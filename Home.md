@@ -21,7 +21,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 
 * G2D manual   
   한글 및 영문 매뉴얼  
-  G2D 환경설정 및 시작 가이드라인(매뉴얼 부록 참고)   
+  G2D 환경설정 및 시작 가이드라인 (매뉴얼에 있는 부록 참고)   
   https://github.com/floodmodel/G2D/tree/master/DownloadStableBinSampleDataDocuments 에서 다운로드
 
 ### QGIS-G2D
