@@ -9,7 +9,7 @@ G2D(Grid based 2-Dimensional land surface flood model)는 한국건설기술연�
 G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있으며, 모형의 안정성 및 정확도 향상, 기능 추가, 모델링 S/W 개발 등이 진행되고 있다.
 
 ## G2D GUI
-* QGIS plug-in GUI인 QGIS-G2D를 이용할 수 있다.
+* QGIS plug-in GUI인 QGIS-G2D를 이용할 수 있다.  
   (https://github.com/floodmodel/QGIS-G2D/releases)
 
 
