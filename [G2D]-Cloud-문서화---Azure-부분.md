@@ -1,0 +1,1 @@
+[[G2D] Cloud 문서화 - Azure 부분](https://docs.google.com/document/d/1u50MWqksbLyzpYOE7ySea75Q32CGzcXiEPI8tJHmHnU/edit#)
