@@ -19,5 +19,5 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 
 ### QGIS-G2D
-- G2D 모형의 QGIS plugin GUI
-- https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D 에서 다운로드
+- G2D 모형의 QGIS plugin GUI  
+  https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D 에서 다운로드
