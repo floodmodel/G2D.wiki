@@ -17,7 +17,8 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 * G2D model  
   G2D2020 모형 실행 파일, sample data, manual, source code  
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
-
+* CUDA Tool kit  
+  G2D v.2021 이상에서는 CUDA tool kit 11.2 이상의 버전 설치
 ### QGIS-G2D
 - G2D 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D 에서 다운로드
