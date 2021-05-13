@@ -16,6 +16,8 @@ The G2D model is being continuously developed by the KICT.
 * The G2D model    
   Including the G2D2019 model executable files, sample data, manual, and source code.   
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion  
+* CUDA Tool kit  
+  The G2D v.2021 and later need to install CUDA tool kit 11.2 or later  
 
 ### QGIS-G2D
 - QGIS plugin GUI of G2D model  
