@@ -9,7 +9,7 @@ The G2D model is being continuously developed by the KICT.
 
 ## G2D GUI
 * Tthe G2D GUI for QGIS plug-in (QGIS-G2D).   
-  (https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D)
+  (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D)
 
 ## Download
 ### Latest version
@@ -21,4 +21,4 @@ The G2D model is being continuously developed by the KICT.
 
 ### QGIS-G2D
 - QGIS plugin GUI of G2D model  
-  https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D
+  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D  
