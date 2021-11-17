@@ -10,7 +10,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 
 ## G2D GUI
 * QGIS plug-in GUI인 QGIS-G2D를 이용할 수 있다.  
-  (https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D)
+  (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D)
 
 ## Download
 ### Latest version
@@ -21,4 +21,4 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   G2D v.2021 이상에서는 CUDA tool kit 11.2 이상의 버전 설치
 ### QGIS-G2D
 - G2D 모형의 QGIS plugin GUI  
-  https://github.com/floodmodel/repository_QGIS3.8/tree/master/QGIS_G2D 에서 다운로드
+  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 다운로드
