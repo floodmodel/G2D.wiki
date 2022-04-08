@@ -19,6 +19,10 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 * CUDA Tool kit  
   G2D v.2021 이상에서는 CUDA tool kit 11.2 이상의 버전 설치
+
+* (2022.4.8 임시 알림) NVIDIA Graphic card가 아닌 경우(AMD 등) cudart64_110.dll 를 g2d.exe에 배치해야 run이 가능합니다.
+project file(xml)에서 UsingGPU=false인 경우에도 필요합니다. 이문제는 해결하기 위해 노력중입니다.
+
 ### QGIS-G2D
 - G2D 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 다운로드
