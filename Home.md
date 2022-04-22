@@ -25,4 +25,7 @@ project file(.g2p)에서 UsingGPU 옵션이 false로 설정된 경우에도 파�
 
 ### QGIS-G2D
 - G2D 모형의 QGIS plugin GUI  
-  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 다운로드
+  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 다운로드  
+
+## Acknowledgements  
+- This research was funded by Korea Ministry of Environment (MOE) as “Water Management Research Program” 
