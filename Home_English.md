@@ -21,6 +21,7 @@ The G2D model is being continuously developed by the KICT.
 * CUDA Tool kit  
   The G2D v.2021 and later need to install CUDA tool kit 11.2 or later  
   Even if NVIDIA Graphic card is not used(ex. AMD graphic card etc) and UsingGPU option in the G2D model project file(.g2p) is set 'flase', cudart64_110.dll file is required.    
+  cudart64_110.dll file has to be in the folder included in Windows path or in the same folder of G2D.exe.  
  
 ### QGIS-G2D
 - QGIS plugin GUI of G2D model  
