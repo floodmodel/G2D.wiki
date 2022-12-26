@@ -5,6 +5,7 @@ G2D(Grid based 2-Dimensional land surface flood model)는 한국건설기술연�
 * 2018년에는 모의 속도와 안정성이 향상되었다.
 * 2019년에는 QGIS plug-in으로 GUI가 개발되었다.
 * 2020년에는 C++로 작성된 G2D 모형이 개발되었다.
+* 2021년에는 NVIDIA GPU를 이용한 가속기법이 개발되었다.
 
 G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있다.
 
