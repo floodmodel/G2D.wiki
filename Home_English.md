@@ -5,7 +5,9 @@ Grid based 2-Dimensional land surface flood model (G2D) is a squared grid-based 
 * In 2018, simulation speed and stability were improved.
 * In 2019, GUI was developed as QGIS plug-in. 
 * In 2020, the G2D model written by C++ was developed.  
-The G2D model is being continuously developed by the KICT.
+* In 2021, the simulator using NVIDIA GPU was developed.  
+
+The G2D model is being continuously developed by the KICT.  
 
 ## G2D GUI
 * Tthe G2D GUI for QGIS plug-in (QGIS-G2D).   
