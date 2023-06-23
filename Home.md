@@ -29,5 +29,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 - G2D 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 다운로드  
 
-## Acknowledgements  
-- This research was funded by Korea Ministry of Environment (MOE) as “Water Management Research Program” 
+## YouTube video clips
+- Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
+- The G2D model : [**[Link]**](https://www.youtube.com/watch?v=lnXc0Z8PRyY)  
+- Introduction to the GRM and G2D model (ETRI Open Source Tech Day 2021) : [**[Link]**](https://www.youtube.com/watch?v=OFRqzLPlD2Q)   
