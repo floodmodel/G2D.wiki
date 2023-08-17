@@ -19,8 +19,8 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   G2D2020 모형 실행 파일, sample data, manual, source code  
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 * CUDA Tool kit  
-+ G2D v.2021 이상에서는 CUDA tool kit 11.2 이상의 버전 설치 (Windows 11에서는 12.2 이상).
-+ CUDA 11은 Compute Capability 3.5이상을 요구합니다.(GeForce GTX 550 Ti의 경우 2.1 , GeForce RTX 3090의 경우 8.6).
+ * G2D v.2021 이상에서는 CUDA tool kit 11.2 이상의 버전 설치 (Windows 11에서는 12.2 이상).
+ * CUDA 11은 Compute Capability 3.5이상을 요구합니다.(GeForce GTX 550 Ti의 경우 2.1 , GeForce RTX 3090의 경우 8.6).
 
 * NVIDIA Graphic card가 아닌 경우(AMD 등)에도 cudart64_110.dll 파일이 Windows path로 설정된 위치에 있거나  
   cudart64_110.dll 파일을 g2d.exe와 같은 폴더에 배치해야 run이 가능합니다.  
