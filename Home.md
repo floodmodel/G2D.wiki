@@ -26,6 +26,9 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   cudart64_110.dll 파일을 g2d.exe와 같은 폴더에 배치해야 run이 가능합니다.  
    project file(.g2p)에서 UsingGPU 옵션이 false로 설정된 경우에도 파일이 필요합니다.   
 
+### ETC
+ * Windows path로 설정된 위치에 VCOMP140.DLL가 존재해야 합니다.
+
 ### QGIS-G2D
 - G2D 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 다운로드  
