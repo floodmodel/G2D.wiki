@@ -20,7 +20,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 
 ### GPU 관련  
- * G2D v.2021 이상에서는 CUDA tool kit 11.2 에서 개발되었습니다.
+ * G2D v.2021 부터 CUDA tool kit 11.2에서 개발되었습니다.
  * CUDA 11은 NVIDIA Driver version으로 452.39 이상을 요구합니다.(CUDA Toolkit은 설치생략해도 됩니다.)
 
 
