@@ -26,6 +26,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 ### GPU 관련 사항 
  * G2D v.2021 부터 CUDA tool kit 11.2에서 개발됨.
  * CUDA 11은 NVIDIA Driver version으로 452.39 이상을 요구(RTX Desktop Manager는 생략 가능) (CUDA Toolkit은 불필요)
+ * NVIDIA 그래픽 카드를 사용하지 않는 경우 혹은 UsingGPU 옵션을 선택하지 않는 경우에도 cudart64_110.dll 파일이 필요하며, cudart64_110.dll 파일이 Windows path에 설정된 폴더 혹은 G2D.exe 파일과 같은 폴더에 있어야 함.
 
 
 ### vcomp140.dll 관련 사항
