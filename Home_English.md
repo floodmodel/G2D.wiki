@@ -32,6 +32,7 @@ The G2D model is being continuously developed by the KICT.
 * VCOMP140.DLL is required in the folder included in the Windows path. The details are as follows.
   * If the OS is Windows 11, there is no problem.
   * If the OS is Windows 10, VCOMP140.DLL file can be installed by using one of the methods below.  
+    +	Install Visual Studio 2015 or later.  
     +	Install Microsoft Visual C++ 2015 Redistributable or later  
     +	Install NVIDIA driver 536.67 or later by default(installing RTX Desktop Manager is required) settings.  
     +	Install QGIS 3.10.14 or later and add "C:\Program Files\QGIS 3.10\bin\" to Windows path.  
