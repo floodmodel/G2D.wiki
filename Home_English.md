@@ -35,7 +35,7 @@ The G2D model is being continuously developed by the KICT.
     +	Install Visual Studio 2015 or later version including VCOMP140.DLL file.  
     +	Install Microsoft Visual C++ 2015 Redistributable or later version including VCOMP140.DLL file.  
     +	Install NVIDIA driver 536.67 or later version including VCOMP140.DLL file by default(installing RTX Desktop Manager is required) settings.  
-    +	Install QGIS 3.10.14 or later version including VCOMP140.DLL file and add "C:\Program Files\QGIS 3.10\bin\" to Windows path.  
+    +	Install QGIS 3.10.14 or later version including VCOMP140.DLL file and add "C:\Program Files\QGIS 3.10\bin\" to Windows path. The directory name of QGIS can be changed according to the QGIS version.
 
 ## YouTube video clips
 - Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
