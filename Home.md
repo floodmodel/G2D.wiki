@@ -16,7 +16,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 ## Download
 ### Latest version
 * G2D model  
-  G2D2020 모형 실행 파일, sample data, manual, source code  
+  G2D 모형 실행 파일(.exe), sample data, manual, source code  
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 
 ### QG2D
