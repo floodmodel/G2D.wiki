@@ -19,12 +19,16 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   G2D2020 모형 실행 파일, sample data, manual, source code  
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 
-### GPU 관련  
+### QG2D
+- G2D 모형의 QGIS plugin GUI  
+  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D 에서 다운로드  
+
+### GPU 관련 사항 
  * G2D v.2021 부터 CUDA tool kit 11.2에서 개발됨.
  * CUDA 11은 NVIDIA Driver version으로 452.39 이상을 요구(RTX Desktop Manager는 생략 가능) (CUDA Toolkit은 불필요)
 
 
-### vcomp140.dll 관련
+### vcomp140.dll 관련 사항
 * Windows path로 설정된 위치에 VCOMP140.DLL가 필요하며, 구체적으로는 아래를 참고
   * 만일 OS가 Windows 11이면 문제 없음   
   * 만일 OS가 Windows 10이면 아래의 방법 중 하나를 이용해서 VCOMP140.DLL 파일을 설치 할 수 있음
@@ -32,11 +36,6 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
     +	Microsoft Visual C++ 2015 Redistributable 이상 설치  
     +	NVIDIA driver 536.67 이상을 default(RTX Desktop Manager 설치 포함) 설정으로 설치
     +	QGIS 3.10.14 이상을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 OS path에 추가  
-
-
-### QG2D
-- G2D 모형의 QGIS plugin GUI  
-  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D 에서 다운로드  
 
 ## YouTube video clips
 - Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
