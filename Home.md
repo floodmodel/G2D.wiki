@@ -26,8 +26,8 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 
 ### ETC
 * Windows path로 설정된 위치에 VCOMP140.DLL가 존재해야 합니다.
- - aa
-  + bb
+  - aa
+    + bb
 
 ### QGIS-G2D
 - G2D 모형의 QGIS plugin GUI  
