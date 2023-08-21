@@ -20,8 +20,8 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion 에서 다운로드
 
 ### GPU 관련  
- * G2D v.2021 부터 CUDA tool kit 11.2에서 개발되었습니다.
- * CUDA 11은 NVIDIA Driver version으로 452.39 이상을 요구합니다.(CUDA Toolkit은 설치생략해도 됩니다.)
+ * G2D v.2021 부터 CUDA tool kit 11.2에서 개발됨.
+ * CUDA 11은 NVIDIA Driver version으로 452.39 이상을 요구(RTX Desktop Manager는 생략 가능) (CUDA Toolkit은 불필요)
 
 
 ### vcomp140.dll 관련
@@ -31,7 +31,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
   * if os = win 10
     +	VS 2015 설치 했으면 ok
     +	or
-    +	VC 2015 re dist 설치했으면 ok 
+    +	VC 2015 redist 설치했으면 ok 
     +	or
     +	NVIDIA driver 536.67 를 default(RTX Desktop Manager 포함) 설치했으면 ok
     +	or
