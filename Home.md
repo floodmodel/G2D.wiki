@@ -25,18 +25,13 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 
 
 ### vcomp140.dll 관련
-* Windows path로 설정된 위치에 VCOMP140.DLL가 필요
-* 좀더 구체적으로는 아래를 참고
-  * if os = win 11 then ok 
-  * if os = win 10
-    +	VS 2015 설치 했으면 ok
-    +	or
-    +	VC 2015 redist 설치했으면 ok 
-    +	or
-    +	NVIDIA driver 536.67 를 default(RTX Desktop Manager 포함) 설치했으면 ok
-    +	or
-    +	QGIS 3.10.14 설치하고 C:\Program Files\QGIS 3.10\bin\ 여기를 os path에 추가하면 ok 
-
+* Windows path로 설정된 위치에 VCOMP140.DLL가 필요하며, 구체적으로는 아래를 참고
+  * 만일 OS가 Windows 11이면 문제 없음   
+  * 만일 OS가 Windows 10이면 아래의 방법 중 하나를 이용해서 VCOMP140.DLL 파일 설치 할 수 있음
+    +	Visual Studio 2015 이상 설치  
+    +	Microsoft Visual C++ 2015 Redistributable 이상 설치  
+    +	NVIDIA driver 536.67 이상을 default(RTX Desktop Manager 설치 포함) 설정으로 설치
+    +	QGIS 3.10.14 이상을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 OS path에 추가  
 
 
 ### QG2D
