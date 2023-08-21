@@ -36,7 +36,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
     +	Visual Studio 2015 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전 설치  
     +	Microsoft Visual C++ 2015 Redistributable 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전 설치  
     +	NVIDIA driver 536.67 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전을 default(RTX Desktop Manager 설치 포함) 설정으로 설치
-    +	QGIS 3.10.14 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 Windows path에 추가  
+    +	QGIS 3.10.14 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 Windows path에 추가. QGIS 폴더명은 QGIS 버전에 따라서 변경될 수 있음.  
 
 ## YouTube video clips
 - Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
