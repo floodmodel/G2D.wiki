@@ -18,11 +18,25 @@ The G2D model is being continuously developed by the KICT.
 * The G2D model    
   Including the G2D2019 model executable files, sample data, manual, and source code.   
   https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion  
-* CUDA Tool kit  
-  The G2D v.2021 and later need to install CUDA tool kit 11.2 or later  
-  Even if NVIDIA Graphic card is not used(ex. AMD graphic card etc) and UsingGPU option in the G2D model project file(.g2p) is set 'flase', cudart64_110.dll file is required.    
-  cudart64_110.dll file has to be in the folder included in Windows path or in the same folder of G2D.exe.  
- 
+
 ### QG2D
-- QGIS plugin GUI of G2D model  
+* QGIS plugin GUI of G2D model  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D  
+
+### GPU related terms
+* The G2D v.2021 and later were developed using the CUDA tool kit 11.2 or later environment.  
+* CUDA 11 needs NVIDIA Driver version 452.39 or later (RTX Desktop Manager and CUDA Toolkit are not required).  
+* Even if NVIDIA Graphic card is not installed and 'UsingGPU' option is not applied, cudart64_110.dll file is required. cudart64_110.dll file has to be in the folder included in the Windows path or in the same folder of G2D.exe.  
+ 
+### vcomp140.dll related terms
+* VCOMP140.DLL is required in the folder included in the Windows path. The details are as follows.
+  * If the OS is Windows 11, there is no problem.
+  * If the OS is Windows 10, VCOMP140.DLL file can be installed by using one of the methods below.  
+    +	Install Microsoft Visual C++ 2015 Redistributable or later  
+    +	Install NVIDIA driver 536.67 or later by default(installing RTX Desktop Manager is required) settings.  
+    +	Install QGIS 3.10.14 or later and add "C:\Program Files\QGIS 3.10\bin\" to Windows path.  
+
+## YouTube video clips
+- Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
+- The G2D model : [**[Link]**](https://www.youtube.com/watch?v=lnXc0Z8PRyY)  
+- Introduction to the GRM and G2D model (ETRI Open Source Tech Day 2021) : [**[Link]**](https://www.youtube.com/watch?v=OFRqzLPlD2Q)   
