@@ -36,7 +36,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
     +	Visual Studio 2015 이상 설치  
     +	Microsoft Visual C++ 2015 Redistributable 이상 설치  
     +	NVIDIA driver 536.67 이상을 default(RTX Desktop Manager 설치 포함) 설정으로 설치
-    +	QGIS 3.10.14 이상을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 OS path에 추가  
+    +	QGIS 3.10.14 이상을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 Windows path에 추가  
 
 ## YouTube video clips
 - Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
