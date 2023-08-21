@@ -27,7 +27,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 ### vcomp140.dll 관련
 * Windows path로 설정된 위치에 VCOMP140.DLL가 필요하며, 구체적으로는 아래를 참고
   * 만일 OS가 Windows 11이면 문제 없음   
-  * 만일 OS가 Windows 10이면 아래의 방법 중 하나를 이용해서 VCOMP140.DLL 파일 설치 할 수 있음
+  * 만일 OS가 Windows 10이면 아래의 방법 중 하나를 이용해서 VCOMP140.DLL 파일을 설치 할 수 있음
     +	Visual Studio 2015 이상 설치  
     +	Microsoft Visual C++ 2015 Redistributable 이상 설치  
     +	NVIDIA driver 536.67 이상을 default(RTX Desktop Manager 설치 포함) 설정으로 설치
