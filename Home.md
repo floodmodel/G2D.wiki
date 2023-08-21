@@ -32,12 +32,19 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 * if os = win 10
 
  +	VS 2015 설치 했으면 ok
+
  +	or
+
  +	VC 2015 re dist 설치했으면 ok 
+
  +	or
+
  +	NVIDIA driver 536.67 를 default(RTX Desktop Manager 포함) 설치했으면 ok
+
  +	or
+
  +	QGIS 3.10.14 설치하고 C:\Program Files\QGIS 3.10\bin\ 여기를 os path에 추가하면 ok 
+
 
 
 ### QGIS-G2D
