@@ -8,10 +8,14 @@ G2D(Grid based 2-Dimensional land surface flood model)는 한국건설기술연�
 * 2021년에는 NVIDIA GPU를 이용한 가속기법이 개발되었다.
 
 G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있다.
+<br/>  
 
 ## G2D GUI
 * QGIS plug-in GUI인 QG2D를 이용할 수 있다.  
   (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D)
+* QG2D 설치 및 실행 방법은 QG2D tutorial을 참고한다.
+  (https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/QG2D_tutorial.pdf)  
+<br/>  
 
 ## Download
 ### Latest version
@@ -22,6 +26,8 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 ### QG2D
 - G2D 모형의 QGIS plugin GUI  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D 에서 다운로드  
+- QG2D 설치 및 사용 방법
+  https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/QG2D_tutorial.pdf
 
 ### GPU 관련 사항 
  * G2D v.2021 부터 CUDA tool kit 11.2 환경에서 개발됨.
@@ -37,6 +43,7 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
     +	Microsoft Visual C++ 2015 Redistributable 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전 설치  
     +	NVIDIA driver 536.67 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전을 default(RTX Desktop Manager 설치 포함) 설정으로 설치
     +	QGIS 3.10.14 혹은 (VCOMP140.DLL 파일이 포함된) 그 이상의 버전을 설치하고 "C:\Program Files\QGIS 3.10\bin\"를 Windows path에 추가. QGIS 폴더명은 QGIS 버전에 따라서 변경될 수 있음.  
+<br/>  
 
 ## YouTube video clips
 - Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
