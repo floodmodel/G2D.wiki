@@ -12,6 +12,8 @@ The G2D model is being continuously developed by the KICT.
 ## G2D GUI
 * Tthe G2D GUI for QGIS plug-in (QG2D).   
   (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D)
+* The guideline for setting up and how to use the QG2D (QG2D tutorial).
+  (https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/QG2D_tutorial.pdf)
 
 ## Download
 ### Latest version
@@ -22,9 +24,11 @@ The G2D model is being continuously developed by the KICT.
 ### QG2D
 * QGIS plugin GUI of G2D model  
   https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D  
+* Setting up and how to use the QGRM
+  https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/QG2D_tutorial.pdf 
 
 ### GPU related terms
-* The G2D v.2021 and later were developed using the CUDA tool kit 11.2 or later environment.  
+* The G2D v.2021 and later have been developed using the CUDA tool kit 11.2 or later environment.  
 * CUDA 11 needs NVIDIA Driver version 452.39 or later (RTX Desktop Manager and CUDA Toolkit are not required).  
 * Even if NVIDIA Graphic card is not installed and 'UsingGPU' option is not applied, cudart64_110.dll file is required. cudart64_110.dll file has to be in the folder included in the Windows path or in the same folder of G2D.exe.  
  
