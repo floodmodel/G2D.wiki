@@ -8,12 +8,14 @@ Grid based 2-Dimensional land surface flood model (G2D) is a squared grid-based 
 * In 2021, the simulator using NVIDIA GPU was developed.  
 
 The G2D model is being continuously developed by the KICT.  
+<br/>  
 
 ## G2D GUI
 * Tthe G2D GUI for QGIS plug-in (QG2D).   
   (https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QG2D)
 * The guideline for setting up and how to use the QG2D (QG2D tutorial).
   (https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/QG2D_tutorial.pdf)
+<br/>  
 
 ## Download
 ### Latest version
@@ -40,6 +42,7 @@ The G2D model is being continuously developed by the KICT.
     +	Install Microsoft Visual C++ 2015 Redistributable or later version including VCOMP140.DLL file.  
     +	Install NVIDIA driver 536.67 or later version including VCOMP140.DLL file by default(installing RTX Desktop Manager is required) settings.  
     +	Install QGIS 3.10.14 or later version including VCOMP140.DLL file and add "C:\Program Files\QGIS 3.10\bin\" to Windows path. The directory name of QGIS can be changed according to the QGIS version.
+<br/>  
 
 ## YouTube video clips
 - Data processing tools : [**[Link]**](https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s)  
